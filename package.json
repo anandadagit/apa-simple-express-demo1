@@ -1,0 +1,29 @@
+{
+  "name": "apa-simple-express-demo1",
+  "version": "1.0.0",
+  "description": "first simple express application demo",
+  "homepage": "https://github.com/anandadagit/apa-simple-express-demo1#readme",
+  "bugs": {
+    "url": "https://github.com/anandadagit/apa-simple-express-demo1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anandadagit/apa-simple-express-demo1.git"
+  },
+  "license": "ISC",
+  "author": "Anand Veeraswamy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pug": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
